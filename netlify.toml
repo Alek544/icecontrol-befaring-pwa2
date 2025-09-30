@@ -1,0 +1,3 @@
+[build]
+  command = ""
+  publish = "pwa_flat_same_folder"
